@@ -6,7 +6,6 @@ ant==1.10.15-1
 ant-optional==1.10.15-1
 apparmor==4.1.0-1
 appstream==1.0.5-1
-apt==3.0.4
 apt-file==3.3
 apt-transport-https==3.0.4
 apt-utils==3.0.4
@@ -296,7 +295,6 @@ libapparmor1==4.1.0-1
 libappconfig-perl==1.71-2.3
 libappstream5==1.0.5-1
 libapt-pkg-perl==0.1.42
-libapt-pkg7.0==3.0.4
 libarchive-cpio-perl==0.10-3
 libarchive-zip-perl==1.68-1
 libarchive13t64==3.7.4-4+deb13u1
@@ -577,7 +575,7 @@ libdate-calc-xs-perl==6.4-2+b4
 libdate-manip-perl==6.98-1
 libdatetime-locale-perl==1:1.41-1
 libdatetime-perl==2:1.65-1+b2
-libdatetime-timezone-perl==1:2.65-1+2026e
+libdatetime-timezone-perl==1:2.65-1+2026f
 libdatrie-dev==0.2.13-3+b1
 libdatrie1==0.2.13-3+b1
 libdav1d7==1.5.1-1
@@ -1333,7 +1331,7 @@ librtmp-dev==2.4+20151223.gitfa8646d.1-2+b5
 librtmp1==2.4+20151223.gitfa8646d.1-2+b5
 librubberband2==3.3.0+dfsg-2+b3
 libruby==1:3.3+b1
-libruby3.3==3.3.8-2
+libruby3.3==3.3.13-0+deb13u1
 libsamplerate0==0.2.2-4+b2
 libsasl2-2==2.1.28+dfsg1-9
 libsasl2-dev==2.1.28+dfsg1-9
@@ -2090,9 +2088,9 @@ ruby-sdbm==1.0.0-5+b7
 ruby-test-unit==3.6.2-1
 ruby-webrick==1.9.1-1
 ruby-xmlrpc==0.3.3-2
-ruby3.3==3.3.8-2
-ruby3.3-dev==3.3.8-2
-ruby3.3-doc==3.3.8-2
+ruby3.3==3.3.13-0+deb13u1
+ruby3.3-dev==3.3.13-0+deb13u1
+ruby3.3-doc==3.3.13-0+deb13u1
 rubygems-integration==1.19
 runit-helper==2.16.4
 sbsigntool==0.9.4-3.2+deb13u1
@@ -2195,6 +2193,7 @@ zip==3.0-15+deb13u1
 zipcmp==1.11.3-2
 zipmerge==1.11.3-2
 ziptool==1.11.3-2
-zlib1g-dev==1:1.3.dfsg+really1.3.1-1+b1
+zlib1g==1:1.3.dfsg+really1.3.1-1+deb13u1
+zlib1g-dev==1:1.3.dfsg+really1.3.1-1+deb13u1
 zstd==1.5.7+dfsg-1
 zutty==0.16.2.20241020+dfsg1-1
